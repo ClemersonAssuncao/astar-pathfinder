@@ -1,0 +1,20 @@
+{
+  "name": "astar-pathfinder",
+  "version": "1.0.0",
+  "description": "Interactive A* pathfinding algorithm visualizer",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["astar", "pathfinding", "algorithm", "visualization"],
+  "author": "ClemersonAssuncao",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
